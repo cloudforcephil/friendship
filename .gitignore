@@ -1,0 +1,41 @@
+# Salesforce DX specific
+.sfdx/
+.sf/
+.localdevserver/
+
+# LWC specific
+**/jsconfig.json
+**/.eslintrc.json
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependency directories
+node_modules/
+
+# MacOS system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE specific files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# Salesforce Cache and Deployment
+.sf/
+.sfdx/
+.localdevserver/
+deploy-options.json
